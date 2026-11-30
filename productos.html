@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos · Navidad Viajera</title>
+  <link rel="stylesheet" href="productos.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="../landing/index.html">🎄 Navidad Viajera</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menú">☰</button>
+    <nav id="menu">
+      <a href="../landing/index.html">Inicio</a>
+      <a href="index.html" class="activo">Productos</a>
+      <a href="../contactos/index.html">Contactos 🛒 <span id="contador">0</span></a>
+    </nav>
+  </header>
+
+  <section class="titulo">
+    <h1>🎁 Paquetes y productos</h1>
+    <p>Elige tu aventura navideña y reserva en segundos.</p>
+  </section>
+
+  <section class="controles">
+    <input type="search" id="buscar" placeholder="Buscar destino o producto...">
+    <div class="filtros" id="filtros">
+      <button class="filtro activo" data-cat="todos">Todos</button>
+      <button class="filtro" data-cat="viajes">✈️ Viajes</button>
+      <button class="filtro" data-cat="hoteles">🏨 Hoteles</button>
+      <button class="filtro" data-cat="extras">🎅 Extras</button>
+    </div>
+  </section>
+
+  <main id="lista" class="grid"></main>
+  <p id="vacio" class="vacio" hidden>No encontramos resultados 😢</p>
+
+  <div id="aviso" class="aviso"></div>
+
+  <footer>© 2026 Navidad Viajera · Hecho con 💚❤️</footer>
+
+  <script src="productos.js"></script>
+</body>
+</html>

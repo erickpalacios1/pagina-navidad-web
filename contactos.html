@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contactos · Navidad Viajera</title>
+  <link rel="stylesheet" href="contactos.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="../landing/index.html">🎄 Navidad Viajera</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menú">☰</button>
+    <nav id="menu">
+      <a href="../landing/index.html">Inicio</a>
+      <a href="../productos/index.html">Productos</a>
+      <a href="index.html" class="activo">Contactos</a>
+    </nav>
+  </header>
+
+  <section class="titulo">
+    <h1>📬 Contáctanos y reserva</h1>
+    <p>Cuéntanos tu viaje soñado y te respondemos pronto.</p>
+  </section>
+
+  <main class="contenedor">
+    <section class="resumen">
+      <h2>🛒 Tu reserva</h2>
+      <ul id="listaReserva"></ul>
+      <p class="total">Total: <b id="total">$0</b></p>
+      <a href="../productos/index.html" class="enlace">+ Agregar más productos</a>
+
+      <div class="datos">
+        <h3>Información</h3>
+        <p>📍 Sucre, Bolivia</p>
+        <p>📞 +591 600 00000</p>
+        <p>✉️ hola@navidadviajera.com</p>
+        <p>🕘 Lun a Sáb · 9:00 a 19:00</p>
+      </div>
+    </section>
+
+    <form id="formulario" novalidate>
+      <h2>Formulario de contacto</h2>
+
+      <label>Nombre completo
+        <input type="text" id="nombre" placeholder="Tu nombre">
+        <small class="error" id="e-nombre"></small>
+      </label>
+
+      <label>Correo electrónico
+        <input type="email" id="correo" placeholder="tucorreo@ejemplo.com">
+        <small class="error" id="e-correo"></small>
+      </label>
+
+      <label>Teléfono
+        <input type="tel" id="telefono" placeholder="+591 ...">
+        <small class="error" id="e-telefono"></small>
+      </label>
+
+      <div class="fila">
+        <label>Fecha de viaje
+          <input type="date" id="fecha">
+          <small class="error" id="e-fecha"></small>
+        </label>
+        <label>Personas
+          <input type="number" id="personas" min="1" max="20" value="1">
+          <small class="error" id="e-personas"></small>
+        </label>
+      </div>
+
+      <label>Mensaje
+        <textarea id="mensaje" rows="4" placeholder="Cuéntanos qué necesitas..."></textarea>
+      </label>
+
+      <button type="submit" class="btn">Enviar solicitud 🎅</button>
+      <p id="exito" class="exito" hidden></p>
+    </form>
+  </main>
+
+  <footer>© 2026 Navidad Viajera · Hecho con 💚❤️</footer>
+
+  <script src="contactos.js"></script>
+</body>
+</html>
